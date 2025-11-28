@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Learnify — Online Learning Platform</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Skip link for accessibility -->
+  <style>
+    /* tiny inline style to ensure skip link visible immediately */
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{position:static;width:auto;height:auto;padding:.5rem;background:#fff;color:#0b1220;border-radius:.25rem;z-index:1000}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand" aria-label="Learnify - Online Learning">
+        <a href="#" class="brand-link">Learnify</a>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <!-- HERO / BANNER -->
+    <section id="hero" class="hero" aria-label="Hero banner">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">Learn new skills. Grow your career.</h1>
+          <p class="hero-sub">Interactive courses, expert instructors, and hands-on projects — all in one place.</p>
+          <p class="hero-ctas">
+            <a class="btn primary" href="#courses">Browse courses</a>
+            <a class="btn ghost" href="#pricing">See pricing</a>
+          </p>
+        </div>
+
+        <div class="hero-media" aria-hidden="true">
+          <!-- placeholder banner image -->
+          <img src="https://via.placeholder.com/1200x700.png?text=Learnify+Online+Learning+Banner" alt="Illustration of online learning" />
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES (GRID) -->
+    <section id="courses" class="section" aria-label="Courses">
+      <div class="container">
+        <header class="section-header">
+          <h2>Featured Courses</h2>
+          <p class="muted">High-quality courses curated to help you get job-ready.</p>
+        </header>
+
+        <div class="grid courses-grid" role="list">
+          <!-- Course card 1 -->
+          <article class="card course" role="listitem">
+            <img class="card-img" src="https://via.placeholder.com/600x360.png?text=HTML+%26+CSS" alt="HTML and CSS course thumbnail" />
+            <div class="card-body">
+              <h3 class="card-title">HTML &amp; CSS — Build Responsive Sites</h3>
+              <p class="card-desc">Learn modern layout techniques including Flexbox and Grid, build responsive web pages.</p>
+              <div class="card-meta">
+                <span>6 weeks</span> • <span>Beginner</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn" href="#contact">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course card 2 -->
+          <article class="card course" role="listitem">
+            <img class="card-img" src="https://via.placeholder.com/600x360.png?text=JavaScript" alt="JavaScript course thumbnail" />
+            <div class="card-body">
+              <h3 class="card-title">JavaScript Essentials</h3>
+              <p class="card-desc">Understand DOM, events, ES6+ features and build interactive UIs.</p>
+              <div class="card-meta">
+                <span>8 weeks</span> • <span>Beginner → Intermediate</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn" href="#contact">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course card 3 -->
+          <article class="card course" role="listitem">
+            <img class="card-img" src="https://via.placeholder.com/600x360.png?text=React" alt="React course thumbnail" />
+            <div class="card-body">
+              <h3 class="card-title">React — Building Real Apps</h3>
+              <p class="card-desc">Component-based architecture, state management, and building projects with React.</p>
+              <div class="card-meta">
+                <span>10 weeks</span> • <span>Intermediate</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn" href="#contact">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course card 4 -->
+          <article class="card course" role="listitem">
+            <img class="card-img" src="https://via.placeholder.com/600x360.png?text=Portfolio+Projects" alt="Portfolio course thumbnail" />
+            <div class="card-body">
+              <h3 class="card-title">Portfolio Projects</h3>
+              <p class="card-desc">Hands-on capstone projects to showcase in your portfolio and GitHub.</p>
+              <div class="card-meta">
+                <span>6 weeks</span> • <span>All levels</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn" href="#contact">Enroll</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section alt" aria-label="Testimonials">
+      <div class="container">
+        <header class="section-header">
+          <h2>What our learners say</h2>
+        </header>
+
+        <div class="grid testimonials-grid">
+          <blockquote class="testimonial card">
+            <p>“The courses were clear, practical and helped me land my first web dev job.”</p>
+            <footer>— Aisha, Frontend Developer</footer>
+          </blockquote>
+
+          <blockquote class="testimonial card">
+            <p>“Projects and feedback made all the difference. Highly recommended!”</p>
+            <footer>— Rohit, UI Engineer</footer>
+          </blockquote>
+
+          <blockquote class="testimonial card">
+            <p>“Great instructors and a supportive community.”</p>
+            <footer>— Priya, UX Designer</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section" aria-label="Pricing">
+      <div class="container">
+        <header class="section-header">
+          <h2>Pricing Plans</h2>
+          <p class="muted">Choose a plan that fits your learning goals.</p>
+        </header>
+
+        <div class="grid pricing-grid" role="list">
+          <article class="card price-card" role="listitem">
+            <h3 class="price-title">Basic</h3>
+            <p class="price-amount">Free</p>
+            <ul class="price-features">
+              <li>Access to basic courses</li>
+              <li>Community support</li>
+            </ul>
+            <a class="btn" href="#contact">Get started</a>
+          </article>
+
+          <article class="card price-card" role="listitem">
+            <h3 class="price-title">Pro</h3>
+            <p class="price-amount">₹899 / month</p>
+            <ul class="price-features">
+              <li>All courses</li>
+              <li>Project reviews</li>
+              <li>Certificate of completion</li>
+            </ul>
+            <a class="btn primary" href="#contact">Start free trial</a>
+          </article>
+
+          <article class="card price-card" role="listitem">
+            <h3 class="price-title">Team</h3>
+            <p class="price-amount">Contact us</p>
+            <ul class="price-features">
+              <li>Team seats</li>
+              <li>Dedicated support</li>
+            </ul>
+            <a class="btn" href="#contact">Contact sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / INQUIRY FORM -->
+    <section id="contact" class="section" aria-label="Contact">
+      <div class="container">
+        <header class="section-header">
+          <h2>Get in touch</h2>
+          <p class="muted">Have questions? Send us a message and we'll reply within 2 business days.</p>
+        </header>
+
+        <form class="contact-form" action="#" method="post" onsubmit="return false;" aria-label="Contact form">
+          <div class="form-grid">
+            <label for="name">
+              <span class="label">Name</span>
+              <input id="name" name="name" type="text" placeholder="Your full name" required>
+            </label>
+
+            <label for="email">
+              <span class="label">Email</span>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            </label>
+
+            <label for="subject" class="full">
+              <span class="label">Subject</span>
+              <input id="subject" name="subject" type="text" placeholder="What is this regarding?" required>
+            </label>
+
+            <label for="message" class="full">
+              <span class="label">Message</span>
+              <textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
+            </label>
+
+            <div class="form-actions full">
+              <button class="btn primary" type="submit">Send message</button>
+              <button class="btn ghost" type="reset">Reset</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <strong>Learnify</strong>
+        <p class="muted">Online learning for career growth</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Small inline script to toggle mobile nav (no external libs) -->
+  <script>
+    (function(){
+      const btn = document.querySelector('.menu-btn');
+      const nav = document.querySelector('.nav');
+      const navList = document.querySelector('.nav-list');
+      if(!btn || !nav) return;
+      btn.addEventListener('click', () => {
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        nav.classList.toggle('open');
+      });
+      // simple behavior: close nav when clicking a link (mobile)
+      navList.addEventListener('click', e => {
+        if(e.target.tagName === 'A') {
+          nav.classList.remove('open'); btn.setAttribute('aria-expanded','false');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
